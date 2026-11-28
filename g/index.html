@@ -65,7 +65,9 @@ p{margin:0 0 20px;color:var(--text2)}
   var play = 'https://play.google.com/store/apps/details?id=in.gitascroll.app&referrer=' + encodeURIComponent(ref);
   var badge = document.querySelector('.badge.play'); if (badge) badge.href = play;
   var ua = navigator.userAgent || '';
-  if (/Android/i.test(ua)) {
+  if (/Android/i.test(ua) && !false) {
+    document.getElementById('status').textContent = 'The Android app is coming soon to Google Play. It is on iPhone now.';
+  } else if (/Android/i.test(ua)) {
     document.getElementById('status').textContent = 'Opening Google Play…';
     location.replace(play);
   } else if (/iPhone|iPad|iPod/i.test(ua)) {
