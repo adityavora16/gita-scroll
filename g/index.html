@@ -44,7 +44,7 @@ p{margin:0 0 20px;color:var(--text2)}
   <p class="mark">Gita Scroll</p>
   <h1>One verse of the Gita every morning, in your language</h1>
   <p class="hi" lang="hi">हर सुबह गीता का एक श्लोक, आपकी भाषा में</p>
-  <div class="badges"><a class="badge play" href="#"><img src="/assets/badge-google-play.png" alt="Get it on Google Play" width="646" height="250"></a><span class="soon">iPhone: coming soon</span></div>
+  <div class="badges"><a class="badge play" href="#"><img src="/assets/badge-google-play.png" alt="Get it on Google Play" width="646" height="250"></a><a class="badge ios" href="https://apps.apple.com/app/id6832341966"><img src="/assets/badge-app-store.svg" alt="Download on the App Store" width="120" height="40"></a></div>
   <p id="status" class="note"></p>
   <p class="note"><a href="../" style="color:var(--gold)">About Gita Scroll</a></p>
 </main>
@@ -67,7 +67,8 @@ p{margin:0 0 20px;color:var(--text2)}
     document.getElementById('status').textContent = 'Opening Google Play…';
     location.replace(play);
   } else if (/iPhone|iPad|iPod/i.test(ua)) {
-    document.getElementById('status').textContent = 'The iPhone version is coming soon. On Android, open this link on your phone.';
+    document.getElementById('status').textContent = 'Opening the App Store…';
+    location.replace('https://apps.apple.com/app/id6832341966');
   }
 })();
 </script>
