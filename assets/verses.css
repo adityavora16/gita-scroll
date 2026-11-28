@@ -1,0 +1,36 @@
+/* Verse, chapter and all-chapters pages (web/gen/verses). Tokens from /assets/site.css, phone width first. */
+main.wrap { max-width: 720px; }
+.verse-sub { margin-top: -4px; }
+.verse-sa { font-size: 24px; line-height: 1.8; margin: 24px 0 8px; }
+.iast { font-size: 17px; }
+.meaning { font-size: 20px; }
+.caption { font-size: 15px; }
+.fallback { font-size: 15px; }
+.fb-label { font-weight: 600; }
+.words td { font-size: 16px; padding: 8px 8px 8px 0; overflow-wrap: anywhere; }
+.words .sa-word { font-family: var(--font-sa); }
+.words .iast { font-size: 15px; }
+main.wrap > * { max-width: 100%; }
+.vlist { list-style: none; margin: 0; padding: 0; }
+.vlist li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.vlist li a { font-weight: 600; color: var(--accent); text-decoration: none; margin-right: 6px; white-space: nowrap; }
+.vlist li a:hover { text-decoration: underline; }
+.vlist .spk { font-family: var(--font-head); font-weight: 600; color: var(--text2); padding-top: 24px; border-bottom: 0; }
+.pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin: 40px 0 24px; font-size: 16px; }
+.pager a { color: var(--accent); text-decoration: none; padding: 8px 0; }
+.pager a:hover { text-decoration: underline; }
+.topics { margin: 8px 0 24px; }
+.app-card { display: block; text-decoration: none; margin: 32px 0 8px; }
+.app-card h2 { margin: 0 0 10px; color: var(--accent); }
+.app-card h2::after { content: " →"; }
+.app-card ul { margin: 0; padding-left: 20px; color: var(--text2); font-size: 16px; }
+.app-card li { margin: 4px 0; }
+.app-card:hover h2 { text-decoration: underline; }
+.sa-name { font-family: var(--font-sa); }
+.chapters { list-style: none; margin: 24px 0 0; padding: 0; }
+.chapters li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.chapters a { display: block; text-decoration: none; }
+.chapters a:hover .ch-name { color: var(--accent); text-decoration: underline; }
+.ch-n { color: var(--text2); font-size: 15px; display: block; }
+.ch-name { font-family: var(--font-head); font-weight: 600; font-size: 20px; }
+.ch-meta { display: block; font-size: 15px; margin-top: 2px; }

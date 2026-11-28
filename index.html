@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!--app:meta-->
 <title>Gita Scroll · One verse of the Gita every morning</title>
 <meta name="description" content="One verse of the Bhagavad Gita every morning, in your language, with the Sanskrit shlok above it. 12 Indian languages. Free on iPhone, Android soon.">
 <meta name="apple-itunes-app" content="app-id=6832341966">
@@ -10,6 +11,7 @@
 <meta property="og:site_name" content="Gita Scroll">
 <meta property="og:title" content="Gita Scroll · One verse of the Gita every morning">
 <meta property="og:description" content="In your language, with the Sanskrit shlok above it. 12 Indian languages · free.">
+<!--/app:meta-->
 <meta property="og:image" content="https://gitascroll.in/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -69,6 +71,33 @@ h1 { font-family: "Noto Serif", Georgia, serif; font-weight: 600; font-size: cla
 .langs h2 { font-size: 15px; font-weight: 600; color: var(--text2); margin: 0 0 16px; letter-spacing: .02em; }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
 .chips li { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 16px; font-size: 17px; }
+
+.site-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; }
+.nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0; padding: 0; list-style: none; font-size: 16px; }
+.nav a { text-decoration: none; color: var(--text2); }
+.nav a:hover { color: var(--accent); text-decoration: underline; }
+.chips a, .chips span { text-decoration: none; }
+.chips a:hover { color: var(--accent); text-decoration: underline; }
+.chips [aria-current="page"] { font-weight: 600; color: var(--accent); }
+.sec { border-top: 1px solid var(--line); padding: 40px 0 44px; }
+.sec h2 { font-family: "Noto Serif", Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2; margin: 0 0 16px; }
+.sec h3 { font-size: 17px; font-weight: 600; margin: 24px 0 10px; }
+.sec p { margin: 0 0 14px; max-width: 40em; }
+.sec .more { margin: 4px 0 0; }
+.sec .more a { color: var(--accent); font-weight: 600; }
+.verse { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; max-width: 40em; margin: 0 0 16px; }
+.verse .ref { font-size: 15px; color: var(--accent); font-weight: 600; margin: 0 0 10px; }
+.verse .sa { font-family: "Noto Sans Devanagari", sans-serif; font-size: 22px; line-height: 1.7; margin: 0 0 6px; }
+.verse .iast { font-style: italic; color: var(--text2); font-size: 16px; margin: 0 0 14px; }
+.verse .mean { margin: 0; }
+.sec .features { padding: 0; }
+.cols { columns: 2 280px; column-gap: 32px; margin: 0; padding: 0; list-style: none; }
+.cols li { break-inside: avoid; margin: 0 0 6px; }
+.chips.small li { font-size: 16px; }
+.price { border-collapse: collapse; width: 100%; max-width: 32em; font-size: 16px; margin: 4px 0 16px; }
+.price caption { text-align: left; font-weight: 600; padding: 0 0 8px; }
+.price th, .price td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.updated { font-size: 15px; color: var(--text2); margin: 0; padding: 0 0 40px; }
 
 footer { border-top: 1px solid var(--line); margin-top: 8px; color: var(--text2); font-size: 15px; }
 .foot { display: grid; grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr)); gap: 32px; padding-top: 40px; padding-bottom: 28px; }
@@ -178,24 +207,40 @@ footer { border-top: 1px solid var(--line); margin-top: 8px; color: var(--text2)
    "publisher": {
     "@id": "https://gitascroll.in/#maker"
    },
-   "alternateName": "Gita Scroll: Daily Verses",
+   "applicationCategory": "LifestyleApplication",
+   "alternateName": [
+    "Gita Scroll: Daily Verses",
+    "Gita Scroll: Daily Verses, by Aditya Vora"
+   ],
    "url": "https://apps.apple.com/app/id6832341966",
    "installUrl": "https://apps.apple.com/app/id6832341966",
-   "identifier": "com.gitascroll.app"
+   "identifier": [
+    "com.gitascroll.app",
+    {
+     "@type": "PropertyValue",
+     "propertyID": "App Store id",
+     "value": "6832341966"
+    }
+   ],
+   "sameAs": [
+    "https://apps.apple.com/app/id6832341966"
+   ]
   }
  ]
 }
 </script>
 </head>
 <body>
-<header class="wrap"><a class="mark" href="./">Gita Scroll</a></header>
+<header class="wrap site-head"><a class="mark" href="./">Gita Scroll</a><!--app:nav--><nav aria-label="Site"><ul class="nav"><li><a href="/gita/">Gita</a></li></ul></nav><!--/app:nav--></header>
 <main class="wrap">
   <section class="hero">
     <div>
+      <!--app:hero-->
       <h1>One verse of the Gita every morning, in your language</h1>
       <p class="lede">The Sanskrit shlok on top, its meaning in your language below, and a beautiful card to send to your family on WhatsApp in two taps.</p>
-      <div class="badges"><a class="badge play" href="/g/?s=site"><img src="/assets/badge-google-play.png" alt="Get it on Google Play" width="646" height="250"></a><a class="badge ios" href="https://apps.apple.com/app/id6832341966"><img src="/assets/badge-app-store.svg" alt="Download on the App Store" width="120" height="40"></a></div>
-      <p class="meta">Free on iPhone · Android coming soon · No account · 12 Indian languages</p>
+      <!--/app:hero-->
+      <div class="badges"><a class="badge ios" href="https://apps.apple.com/app/id6832341966"><img src="/assets/badge-app-store.svg" alt="Download on the App Store" width="120" height="40"></a></div>
+      <!--app:metaline--><p class="meta">Free on iPhone · Android coming soon · No account · 12 Indian languages</p><!--/app:metaline-->
     </div>
     <div class="fan" aria-label="Gita Scroll verse cards for Gita 2.47 in Gujarati, Hindi and English">
       <img class="c1" src="card-gu.jpg" alt="" width="1080" height="1350">
@@ -204,6 +249,7 @@ footer { border-top: 1px solid var(--line); margin-top: 8px; color: var(--text2)
     </div>
   </section>
 
+  <!--app:sections-->
   <ul class="features">
     <li><b>Your language first</b><span>Pick one of 12 Indian languages. The shlok stays in Sanskrit above it.</span></li>
     <li><b>A verse each morning</b><span>Ready for your WhatsApp status or the family group.</span></li>
@@ -219,6 +265,7 @@ footer { border-top: 1px solid var(--line); margin-top: 8px; color: var(--text2)
       <li lang="kn">ಕನ್ನಡ</li><li lang="ml">മലയാളം</li><li lang="pa">ਪੰਜਾਬੀ</li><li lang="or">ଓଡ଼ିଆ</li>
     </ul>
   </section>
+  <!--/app:sections-->
 </main>
 <footer>
   <div class="wrap foot">
@@ -228,7 +275,7 @@ footer { border-top: 1px solid var(--line); margin-top: 8px; color: var(--text2)
     </div>
     <div>
       <h3>Get the app</h3>
-      <ul><li><a href="g/?s=site">Google Play</a></li><li><a href="https://apps.apple.com/app/id6832341966">App Store (iPhone)</a></li></ul>
+      <ul><li>Android: coming soon</li><li><a href="https://apps.apple.com/app/id6832341966">App Store (iPhone)</a></li></ul>
     </div>
     <div>
       <h3>Help</h3>

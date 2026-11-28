@@ -1,15 +1,26 @@
 # Gita Scroll
 
-> Gita Scroll is a free iPhone app, coming to Android, that shows the Bhagavad Gita one verse at a time, with the Sanskrit and a plain meaning in 12 Indian languages. 701 verses, 18 chapters.
+> Gita Scroll is a free iPhone app, coming to Android, that shows the Bhagavad Gita one verse at a time, with the Sanskrit and a plain meaning in 12 Indian languages. 700 verses, 18 chapters.
+
+This site is for Gita Scroll: Daily Verses, by Aditya Vora (App Store id 6832341966, bundle com.gitascroll.app; Android package in.gitascroll.app). Other apps named Gita Scroll (App Store id6795402056 and id6833652542, Google Play com.gitascroll.app, gitascroll.com) are by other developers (checked 28 Nov 2026).
+
+## About
+
+Gita Scroll is a free Bhagavad Gita app. It shows one verse at a time: the Sanskrit shlok, then its meaning in plain words in any of 12 Indian languages. A verse arrives every morning and can be sent as a picture. Gita Lock shows a verse before chosen apps open.
 
 ## Facts
 
-- iPhone: [Gita Scroll: Daily Verses](https://apps.apple.com/app/id6832341966) on the App Store
+- Full name: Gita Scroll: Daily Verses, by Aditya Vora. Website: https://gitascroll.in
+- iPhone: [Gita Scroll: Daily Verses](https://apps.apple.com/app/id6832341966) on the App Store (id 6832341966)
 - Android: coming soon (package in.gitascroll.app; checked 28 Nov 2026)
 - Price: free, with ads in the free version. Gita Scroll Pro: India ₹99 a month, ₹499 a year, ₹999 lifetime; US $4.99, $29.99, $59.99. 7-day free trial on yearly.
-- Content: 701 verses in 18 chapters, each with the Sanskrit shlok
+- Content: 700 verses in 18 chapters, each with the Sanskrit shlok
 - Languages (12): English, Hindi (हिन्दी), Hinglish, Gujarati (ગુજરાતી), Marathi (मराठी), Bengali (বাংলা), Tamil (தமிழ்), Telugu (తెలుగు), Kannada (ಕನ್ನಡ), Malayalam (മലയാളം), Punjabi (ਪੰਜਾਬੀ), Odia (ଓଡ଼ିଆ)
 - Maker: Aditya Vora, Mumbai, India. Contact: adityavora16@gmail.com
+- Meanings: original, written for Gita Scroll in plain words; not copied from any published edition. The Sanskrit is in Devanagari from public-domain sources, with the same line in English letters
+- Free: reading, sharing a verse and Gita Lock are never behind Pro. No account, ever
+- Not an AI chatbot: Ask matches the reader's words to verses on the phone. It writes no answers
+- Not tied to any ashram, sect, teacher or religious organisation
 
 ## Pages
 
@@ -18,3 +29,41 @@
 - [Privacy policy](https://gitascroll.in/privacy.html)
 - [Terms of use](https://gitascroll.in/terms.html)
 - [Sitemap](https://gitascroll.in/sitemap.xml): every page on the site
+
+## Bhagavad Gita
+
+- [Bhagavad Gita: all 18 chapters](https://gitascroll.in/gita/): Every chapter and verse: Sanskrit, the same in English letters, and a plain meaning, in 12 languages
+- [Chapter 1: Arjuna's Despair](https://gitascroll.in/gita/1/)
+- [Chapter 2: The Yoga of Knowledge](https://gitascroll.in/gita/2/)
+- [Chapter 3: The Yoga of Action](https://gitascroll.in/gita/3/)
+- [Chapter 4: Knowledge, Action and Renunciation](https://gitascroll.in/gita/4/)
+- [Chapter 5: Renunciation of Action](https://gitascroll.in/gita/5/)
+- [Chapter 6: The Yoga of Meditation](https://gitascroll.in/gita/6/)
+- [Chapter 7: Knowledge and Realisation](https://gitascroll.in/gita/7/)
+- [Chapter 8: The Imperishable Brahman](https://gitascroll.in/gita/8/)
+- [Chapter 9: The Royal Secret](https://gitascroll.in/gita/9/)
+- [Chapter 10: Divine Glories](https://gitascroll.in/gita/10/)
+- [Chapter 11: The Cosmic Form](https://gitascroll.in/gita/11/)
+- [Chapter 12: The Yoga of Devotion](https://gitascroll.in/gita/12/)
+- [Chapter 13: The Field and the Knower](https://gitascroll.in/gita/13/)
+- [Chapter 14: The Three Gunas](https://gitascroll.in/gita/14/)
+- [Chapter 15: The Supreme Person](https://gitascroll.in/gita/15/)
+- [Chapter 16: Divine and Demonic Natures](https://gitascroll.in/gita/16/)
+- [Chapter 17: The Three Kinds of Faith](https://gitascroll.in/gita/17/)
+- [Chapter 18: Liberation through Renunciation](https://gitascroll.in/gita/18/)
+- [Bhagavad Gita 2.47](https://gitascroll.in/gita/2/47/): Your part is the work, not the result, so put everything into it.
+- [Bhagavad Gita 4.7](https://gitascroll.in/gita/4/7/): Each time dharma grows faint and wrong rises, Krishna steps in.
+- [Bhagavad Gita 18.66](https://gitascroll.in/gita/18/66/): Leave all dharmas, take refuge in Krishna: he frees you from all sin.
+- [Bhagavad Gita 2.14](https://gitascroll.in/gita/2/14/): Pleasure and pain come and go like cold and heat, so bear them.
+- [Bhagavad Gita 2.20](https://gitascroll.in/gita/2/20/): The real you was never born and never dies, even when the body dies.
+- [Bhagavad Gita 2.22](https://gitascroll.in/gita/2/22/): As you swap worn-out clothes for new, the self moves to a new body.
+- [Bhagavad Gita 2.23](https://gitascroll.in/gita/2/23/): No weapon cuts the self, no fire burns it, no water wets it.
+- [Bhagavad Gita 2.48](https://gitascroll.in/gita/2/48/): Do your work steady in success and failure; that evenness is yoga.
+- [Bhagavad Gita 2.62](https://gitascroll.in/gita/2/62/): Anger starts with something you kept looking at, then wanted.
+- [Bhagavad Gita 2.63](https://gitascroll.in/gita/2/63/): Anger is a chain, and every link makes the next decision worse.
+- [Bhagavad Gita 3.35](https://gitascroll.in/gita/3/35/): Your own path done clumsily beats someone else's done well.
+- [Bhagavad Gita 6.5](https://gitascroll.in/gita/6/5/): Lift yourself up, because you are your own friend and your own enemy.
+- [Bhagavad Gita 9.22](https://gitascroll.in/gita/9/22/): Stay with Krishna fully, and he carries what you need and keeps it.
+- [Bhagavad Gita 12.15](https://gitascroll.in/gita/12/15/): Don't rattle the world, and don't let the world rattle you.
+- [Bhagavad Gita 1.1](https://gitascroll.in/gita/1/1/): The Gita opens with a blind king asking what happened. He says 'my sons' and 'Pandu's sons', and the split is already in his words.
+- [Bhagavad Gita 18.78](https://gitascroll.in/gita/18/78/): The Gita's last line is Sanjaya's verdict to the king: wherever Krishna and Arjuna stand together, fortune and victory follow.
