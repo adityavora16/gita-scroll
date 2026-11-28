@@ -30,6 +30,50 @@ Gita Scroll is a free Bhagavad Gita app. It shows one verse at a time: the Sansk
 - [Terms of use](https://gitascroll.in/terms.html)
 - [Sitemap](https://gitascroll.in/sitemap.xml): every page on the site
 
+## About the app
+
+- [About Gita Scroll](https://gitascroll.in/about/): what the app is, who made it, where the words come from
+- [Questions about Gita Scroll](https://gitascroll.in/faq/): 24 answers: price, ads, languages, sharing, Gita Lock, privacy
+- [Gita Lock](https://gitascroll.in/gita-lock/): one Bhagavad Gita verse before chosen apps open; free
+- [Gita Scroll press kit](https://gitascroll.in/press/): descriptions, facts, prices, screenshots, icon, contact
+
+## Language homes
+
+- [Bhagavad Gita in Hindi (हिन्दी)](https://gitascroll.in/hi/): The Gita in Hindi: the 18 chapters, well-known verses and what the app does
+- [Bhagavad Gita in Hinglish](https://gitascroll.in/hi-latn/): The Gita in Hinglish: the 18 chapters, well-known verses and what the app does
+- [Bhagavad Gita in Gujarati (ગુજરાતી)](https://gitascroll.in/gu/): The Gita in Gujarati: the 18 chapters, well-known verses and what the app does
+- [Bhagavad Gita in Marathi (मराठी)](https://gitascroll.in/mr/): The Gita in Marathi: the 18 chapters, well-known verses and what the app does
+- [Bhagavad Gita in Bengali (বাংলা)](https://gitascroll.in/bn/): The Gita in Bengali: the 18 chapters, well-known verses and what the app does
+- [Bhagavad Gita in Tamil (தமிழ்)](https://gitascroll.in/ta/): The Gita in Tamil: the 18 chapters, well-known verses and what the app does
+- [Bhagavad Gita in Telugu (తెలుగు)](https://gitascroll.in/te/): The Gita in Telugu: the 18 chapters, well-known verses and what the app does
+- [Bhagavad Gita in Kannada (ಕನ್ನಡ)](https://gitascroll.in/kn/): The Gita in Kannada: the 18 chapters, well-known verses and what the app does
+- [Bhagavad Gita in Malayalam (മലയാളം)](https://gitascroll.in/ml/): The Gita in Malayalam: the 18 chapters, well-known verses and what the app does
+- [Bhagavad Gita in Punjabi (ਪੰਜਾਬੀ)](https://gitascroll.in/pa/): The Gita in Punjabi: the 18 chapters, well-known verses and what the app does
+- [Bhagavad Gita in Odia (ଓଡ଼ିଆ)](https://gitascroll.in/or/): The Gita in Odia: the 18 chapters, well-known verses and what the app does
+
+## Topics
+
+- [What the Gita says about anger, fear, grief, duty and more](https://gitascroll.in/topics/): What does the Gita say about anger, anxiety, death, duty or overthinking? 19 subjects, each with the verses on it, the Sanskrit and a plain meaning.
+- [What the Bhagavad Gita says about anger](https://gitascroll.in/topics/anger/): 30 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about anxiety and stress](https://gitascroll.in/topics/anxiety/): 91 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about fear](https://gitascroll.in/topics/fear/): 51 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about overthinking](https://gitascroll.in/topics/overthinking/): 93 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about death](https://gitascroll.in/topics/death/): 43 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about grief and losing someone](https://gitascroll.in/topics/grief/): 33 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about duty](https://gitascroll.in/topics/duty/): 41 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about karma: work and its results](https://gitascroll.in/topics/karma/): 63 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about desire and attachment](https://gitascroll.in/topics/desire/): 84 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about ego](https://gitascroll.in/topics/ego/): 75 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about happiness](https://gitascroll.in/topics/happiness/): 33 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about peace of mind](https://gitascroll.in/topics/peace/): 120 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about focus and the restless mind](https://gitascroll.in/topics/focus/): 82 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about self-control and habits](https://gitascroll.in/topics/self-control/): 142 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about relationships](https://gitascroll.in/topics/relationships/): 96 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about faith and devotion](https://gitascroll.in/topics/faith/): 189 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about the purpose of life](https://gitascroll.in/topics/purpose/): 43 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about self-doubt](https://gitascroll.in/topics/self-doubt/): 54 verses, with the Sanskrit and a plain meaning
+- [What the Bhagavad Gita says about effort and success](https://gitascroll.in/topics/motivation/): 59 verses, with the Sanskrit and a plain meaning
+
 ## Bhagavad Gita
 
 - [Bhagavad Gita: all 18 chapters](https://gitascroll.in/gita/): Every chapter and verse: Sanskrit, the same in English letters, and a plain meaning, in 12 languages
