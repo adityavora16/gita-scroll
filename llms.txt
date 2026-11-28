@@ -1,11 +1,11 @@
 # Gita Scroll
 
-> Gita Scroll is a Bhagavad Gita app for iPhone and Android. One verse of the Bhagavad Gita every morning, in your language, with the Sanskrit shlok above it. 701 verses, 18 chapters, 12 Indian languages.
+> Gita Scroll is a free iPhone app, coming to Android, that shows the Bhagavad Gita one verse at a time, with the Sanskrit and a plain meaning in 12 Indian languages. 701 verses, 18 chapters.
 
 ## Facts
 
 - iPhone: [Gita Scroll: Daily Verses](https://apps.apple.com/app/id6832341966) on the App Store
-- Android: package in.gitascroll.app, in Google's review for Google Play (28 Nov 2026)
+- Android: coming soon (package in.gitascroll.app; checked 28 Nov 2026)
 - Price: free, with ads in the free version. Gita Scroll Pro: India ₹99 a month, ₹499 a year, ₹999 lifetime; US $4.99, $29.99, $59.99. 7-day free trial on yearly.
 - Content: 701 verses in 18 chapters, each with the Sanskrit shlok
 - Languages (12): English, Hindi (हिन्दी), Hinglish, Gujarati (ગુજરાતી), Marathi (मराठी), Bengali (বাংলা), Tamil (தமிழ்), Telugu (తెలుగు), Kannada (ಕನ್ನಡ), Malayalam (മലയാളം), Punjabi (ਪੰਜਾਬੀ), Odia (ଓଡ଼ିଆ)
@@ -13,7 +13,7 @@
 
 ## Pages
 
-- [Home](https://gitascroll.in/): what the app is, with links to both stores
+- [Home](https://gitascroll.in/): what the app is and where to get it
 - [Support](https://gitascroll.in/support.html): help and contact
 - [Privacy policy](https://gitascroll.in/privacy.html)
 - [Terms of use](https://gitascroll.in/terms.html)
