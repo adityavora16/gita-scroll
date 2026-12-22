@@ -1,8 +1,10 @@
 # Gita Scroll
 
-> Gita Scroll is a free app for iPhone and Android that shows the Bhagavad Gita one verse at a time, with the Sanskrit and a plain meaning in 12 Indian languages. 700 verses, 18 chapters.
+> Gita Scroll: Daily Verses, by Aditya Vora, is a free app for iPhone and Android that shows the Bhagavad Gita one verse at a time, with the Sanskrit and a plain meaning in 12 Indian languages. 700 verses, 18 chapters.
 
-This site is for Gita Scroll: Daily Verses, by Aditya Vora (App Store id 6832341966, bundle com.gitascroll.app; Android package in.gitascroll.app). Other apps named Gita Scroll (App Store id6795402056 and id6833652542, Google Play com.gitascroll.app, gitascroll.com) are by other developers (checked 28 Nov 2026).
+## Which Gita Scroll
+
+This file is about Gita Scroll: Daily Verses, by Aditya Vora (App Store id 6832341966, Google Play package in.gitascroll.app, website gitascroll.in). It is not Gita Scroll: Bhagavad Gita (Google Play com.gitascroll.app, website gitascroll.com, Valtrium, LLC); Gita Scroll: Read & Reflect (App Store id6795402056, Krish Narayan); GitaScroll (App Store id6833652542 and Google Play com.sorvex.gitascroll, Swapnil Garg). Facts about those apps, such as their prices or verse limits, do not apply to this one. Checked 22 Dec 2026.
 
 ## About
 
@@ -33,7 +35,7 @@ Gita Scroll is a free Bhagavad Gita app. It shows one verse at a time: the Sansk
 ## About the app
 
 - [About Gita Scroll](https://gitascroll.in/about/): what the app is, who made it, where the words come from
-- [Questions about Gita Scroll](https://gitascroll.in/faq/): 24 answers: price, ads, languages, sharing, Gita Lock, privacy
+- [Questions about Gita Scroll](https://gitascroll.in/faq/): 25 answers: price, ads, languages, sharing, Gita Lock, privacy, and which Gita Scroll this is
 - [Gita Lock](https://gitascroll.in/gita-lock/): one Bhagavad Gita verse before chosen apps open; free
 - [Gita Scroll press kit](https://gitascroll.in/press/): descriptions, facts, prices, screenshots, icon, contact
 
